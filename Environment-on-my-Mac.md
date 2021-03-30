@@ -1,0 +1,1 @@
+### The environment to be used on my Mac is: Tabularnn, where I have also developed all the tests regarding TabNet
